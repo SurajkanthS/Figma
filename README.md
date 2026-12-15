@@ -50,8 +50,180 @@ Frame 1:
 <div class="LOGIN-REGISTER" >LOGIN<br/><br/>REGISTER</div></div>
 </body>
 </html>
+
+.iphone-pro-max {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 440px;
+  min-height: 956px;
+  position: relative;
+}
+
+.iphone-pro-max .image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 440px;
+  height: 956px;
+  aspect-ratio: 0.76;
+  object-fit: cover;
+}
+
+.iphone-pro-max .text-wrapper {
+  position: absolute;
+  top: 61px;
+  left: 21px;
+  width: 377px;
+  font-family: "Josefin Sans-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.iphone-pro-max .LOGIN-REGISTER {
+  position: absolute;
+  top: 621px;
+  left: 31px;
+  width: 360px;
+  font-family: "Josefin Sans-Bold", Helvetica;
+  font-weight: 700;
+  color: #f8f2f2;
+  font-size: 48px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+```
+Frame 2
+```
+    <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="iphone-pro-max" ><img class="image" src="img/image-3.png" />
+<div class="HI-SURAJKANTH" >HI SURAJKANTH,<br/><br/>Explore the world</div>
+<img class="screenshot" src="img/screenshot-2026-12-15-102004-1.png" />
+<img class="img" src="img/screenshot-2026-12-15-102121-1.png" /></div>
+</body>
+</html>
+
+.iphone-pro-max {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 440px;
+  min-height: 956px;
+  position: relative;
+}
+
+.iphone-pro-max .image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 440px;
+  height: 956px;
+  aspect-ratio: 0.76;
+  object-fit: cover;
+}
+
+.iphone-pro-max .HI-SURAJKANTH {
+  position: absolute;
+  top: 29px;
+  left: 17px;
+  width: 402px;
+  font-family: "Josefin Sans-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 36px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.iphone-pro-max .screenshot {
+  position: absolute;
+  top: 208px;
+  left: 33px;
+  width: 370px;
+  height: 110px;
+  aspect-ratio: 3.36;
+  object-fit: cover;
+}
+
+.iphone-pro-max .img {
+  position: absolute;
+  top: 355px;
+  left: 17px;
+  width: 413px;
+  height: 601px;
+  aspect-ratio: 0.6;
+  object-fit: cover;
+}
 ```
 
+Frame 3
+```
+    <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="globals.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="iphone-pro-max" ><img class="image" src="img/image-3.png" />
+<img class="screenshot" src="img/screenshot-2026-12-15-102320-1.png" />
+<div class="text-wrapper" >TICKET BOOKED SUCCESFULLY</div></div>
+</body>
+</html>
+
+.iphone-pro-max{
+background-color: #ffffff;
+width: 100%;
+min-width: 440px;
+min-height: 956px;
+position: relative;
+}
+.iphone-pro-max{
+position: absolute;
+top: 0;
+left: 0;
+width: 440px;
+height: 956px;
+aspect-ratio: 0.76;
+object-fit: cover;
+}
+.iphone-pro-max{
+position: absolute;
+top: 245px;
+left: 34px;
+width: 375px;
+height: 637px;
+aspect-ratio: 0.59;
+object-fit: cover;
+}
+.iphone-pro-max .text-wrapper {
+position: absolute;
+top: 41px;
+left: 34px;
+width: 373px;
+font-family: "Josefin Sans-Bold", Helvetica;
+font-weight: 700;
+color: #000000;
+font-size: 36px;
+text-align: center;
+letter-spacing: 0;
+line-height: normal;
+}
+```
 
 ## OUTPUT:
 
