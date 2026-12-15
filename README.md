@@ -35,6 +35,7 @@ Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
 Frame 1:
+```
     <!DOCTYPE html>
 <html>
 <head>
@@ -49,7 +50,7 @@ Frame 1:
 <div class="LOGIN-REGISTER" >LOGIN<br/><br/>REGISTER</div></div>
 </body>
 </html>
-
+```
 
 
 ## OUTPUT:
